@@ -120,13 +120,13 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-237%20hrs%2025%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.78%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.81%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 227.4 kB Used in GitHub's Storage 
  > 
-> 🏆 397 Contributions in the Year 2026
+> 🏆 399 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -137,21 +137,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                458 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.54 % 
-🌆 Daytime                1251 commits        ██████████░░░░░░░░░░░░░░░   39.70 % 
-🌃 Evening                723 commits         ██████░░░░░░░░░░░░░░░░░░░   22.95 % 
-🌙 Night                  719 commits         ██████░░░░░░░░░░░░░░░░░░░   22.82 % 
+🌞 Morning                461 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
+🌆 Daytime                1259 commits        ██████████░░░░░░░░░░░░░░░   39.69 % 
+🌃 Evening                733 commits         ██████░░░░░░░░░░░░░░░░░░░   23.11 % 
+🌙 Night                  719 commits         ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   585 commits         █████░░░░░░░░░░░░░░░░░░░░   18.57 % 
-Tuesday                  327 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
-Wednesday                529 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.79 % 
-Thursday                 489 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
-Friday                   427 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
-Saturday                 104 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
-Sunday                   690 commits         █████░░░░░░░░░░░░░░░░░░░░   21.90 % 
+Monday                   585 commits         █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
+Tuesday                  327 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
+Wednesday                535 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
+Thursday                 493 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
+Friday                   437 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
+Saturday                 104 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
+Sunday                   691 commits         █████░░░░░░░░░░░░░░░░░░░░   21.78 % 
 ```
 
 
@@ -161,22 +161,41 @@ Sunday                   690 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Python                   51 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Copilot                  24 mins             ████████████░░░░░░░░░░░░░   47.22 % 
+Copilot CLI              17 mins             ████████░░░░░░░░░░░░░░░░░   33.59 % 
+Codex Vscode             9 mins              █████░░░░░░░░░░░░░░░░░░░░   19.20 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+xboxArudino              51 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  51 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 51 mins (100.0%)
+
+✍️ 127 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 3,662,888 Input Tokens, 4,358 Output Tokens
+
+💵 $16.06 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 8 AI Prompts
+
+Opus                     127 lines           █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 72 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -196,7 +215,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 04:26:33 UTC
+ Last Updated on 07/12/2026 04:48:25 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
