@@ -116,15 +116,15 @@
 ## ⏱️ Weekly Coding Activity (WakaTime)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-246%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-247%20hrs%2047%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-237%20hrs%2025%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-238%20hrs%2030%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.81%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 227.4 kB Used in GitHub's Storage 
+> 📦 227.5 kB Used in GitHub's Storage 
  > 
 > 🏆 399 Contributions in the Year 2026
  > 
@@ -182,11 +182,11 @@ Windows                  51 mins             ███████████�
 
 ✍️ 127 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 3,662,888 Input Tokens, 4,358 Output Tokens
+🔤 3,662,888 Input Tokens, 26,974 Output Tokens
 
-💵 $16.06 Estimated AI Cost This Week
+💵 $16.52 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 8 AI Prompts
+🧠 3 AI Sessions, 8 AI Prompts
 
 Opus                     127 lines           █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -194,7 +194,7 @@ GPT                      0 lines             ░░░░░░░░░░░�
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
 📝 Concise Prompter — average 72 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -215,7 +215,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 04:48:25 UTC
+ Last Updated on 08/12/2026 08:46:50 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
