@@ -161,41 +161,46 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   51 mins             █████████████████████████   100.00 % 
+Python                   59 mins             ███████████████████░░░░░░   77.35 % 
+Bash                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
+JSON                     7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-Copilot                  24 mins             ████████████░░░░░░░░░░░░░   47.22 % 
-Copilot CLI              17 mins             ████████░░░░░░░░░░░░░░░░░   33.59 % 
-Codex Vscode             9 mins              █████░░░░░░░░░░░░░░░░░░░░   19.20 % 
+Copilot                  32 mins             ██████████░░░░░░░░░░░░░░░   41.58 % 
+Copilot CLI              26 mins             █████████░░░░░░░░░░░░░░░░   34.78 % 
+Codex Vscode             9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.65 % 
+VS Code                  8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
 
 🐱‍💻 Projects: 
-xboxArudino              51 mins             █████████████████████████   100.00 % 
+xboxArudino              1 hr 17 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  51 mins             █████████████████████████   100.00 % 
+Windows                  1 hr 17 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 51 mins (100.0%)
+⏱ AI Coding Time: 1 hr 13 mins (95.35%)
 
-✍️ 127 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 538 lines written by AI, 6 lines written by hand (98.9% AI-written)
 
-🔤 3,662,888 Input Tokens, 26,974 Output Tokens
+🔤 16,357,892 Input Tokens, 66,494 Output Tokens
 
-💵 $16.52 Estimated AI Cost This Week
+💵 $68.09 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 8 AI Prompts
+🧠 4 AI Sessions, 12 AI Prompts
 
-Opus                     127 lines           █████████████████████████   100.00 % 
+Opus                     539 lines           █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 72 characters per prompt
+🤖 AI-Driven — 98.9% of written lines came from AI
+📝 Concise Prompter — average 82 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🚀 High AI Trust — 1.1% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -215,7 +220,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 11:43:03 UTC
+ Last Updated on 11/12/2026 12:27:11 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
