@@ -116,9 +116,9 @@
 ## ⏱️ Weekly Coding Activity (WakaTime)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-247%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-248%20hrs%2013%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-238%20hrs%2030%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-238%20hrs%2053%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.81%20million%20lines%20of%20code-blue?style=flat)
 
@@ -161,46 +161,50 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   59 mins             ███████████████████░░░░░░   77.35 % 
-Bash                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
-JSON                     7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
-Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Python                   2 hrs 25 mins       ██████████████████░░░░░░░   71.72 % 
+Bash                     29 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.41 % 
+Other                    15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
+JSON                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
+Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
 
 🔥 Editors: 
-Copilot                  32 mins             ██████████░░░░░░░░░░░░░░░   41.58 % 
-Copilot CLI              26 mins             █████████░░░░░░░░░░░░░░░░   34.78 % 
-Codex Vscode             9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.65 % 
-VS Code                  8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
+VS Code                  1 hr 44 mins        █████████████░░░░░░░░░░░░   51.48 % 
+Copilot CLI              50 mins             ██████░░░░░░░░░░░░░░░░░░░   25.13 % 
+Copilot                  37 mins             █████░░░░░░░░░░░░░░░░░░░░   18.54 % 
+Codex Vscode             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
 
 🐱‍💻 Projects: 
-xboxArudino              1 hr 17 mins        █████████████████████████   100.00 % 
+llm_engineering          1 hr 47 mins        █████████████░░░░░░░░░░░░   53.33 % 
+xboxArudino              1 hr 17 mins        ██████████░░░░░░░░░░░░░░░   38.35 % 
+Desktop                  15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
+LLMEngineering           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 
 💻 Operating System: 
-Windows                  1 hr 17 mins        █████████████████████████   100.00 % 
+Windows                  3 hrs 22 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 13 mins (95.35%)
+⏱ AI Coding Time: 2 hrs 10 mins (64.33%)
 
-✍️ 538 lines written by AI, 6 lines written by hand (98.9% AI-written)
+✍️ 538 lines written by AI, 2,139 lines written by hand (20.1% AI-written)
 
-🔤 16,357,892 Input Tokens, 66,494 Output Tokens
+🔤 17,607,820 Input Tokens, 89,063 Output Tokens
 
-💵 $68.09 Estimated AI Cost This Week
+💵 $70.64 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 12 AI Prompts
+🧠 6 AI Sessions, 18 AI Prompts
 
 Opus                     539 lines           █████████████████████████   100.00 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.9% of written lines came from AI
-📝 Concise Prompter — average 82 characters per prompt
+🧑‍💻 Mostly Hands-On — 20.1% of written lines came from AI
+📝 Concise Prompter — average 96 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 1.1% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 86.74% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -220,7 +224,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 12:27:11 UTC
+ Last Updated on 12/12/2026 12:36:15 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
