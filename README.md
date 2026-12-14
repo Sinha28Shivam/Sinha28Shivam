@@ -161,50 +161,49 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   2 hrs 25 mins       ██████████████████░░░░░░░   71.72 % 
-Bash                     29 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.41 % 
-Other                    15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-JSON                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
-Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
+Python                   1 hr 33 mins        ████████████████░░░░░░░░░   62.16 % 
+Bash                     29 mins             █████░░░░░░░░░░░░░░░░░░░░   19.29 % 
+Other                    15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.99 % 
+JSON                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
+Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
 
 🔥 Editors: 
-VS Code                  1 hr 44 mins        █████████████░░░░░░░░░░░░   51.48 % 
-Copilot CLI              50 mins             ██████░░░░░░░░░░░░░░░░░░░   25.13 % 
-Copilot                  37 mins             █████░░░░░░░░░░░░░░░░░░░░   18.54 % 
-Codex Vscode             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
+VS Code                  1 hr 44 mins        █████████████████░░░░░░░░   68.89 % 
+Copilot CLI              33 mins             ██████░░░░░░░░░░░░░░░░░░░   22.27 % 
+Copilot                  13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
 
 🐱‍💻 Projects: 
-llm_engineering          1 hr 47 mins        █████████████░░░░░░░░░░░░   53.33 % 
-xboxArudino              1 hr 17 mins        ██████████░░░░░░░░░░░░░░░   38.35 % 
-Desktop                  15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-LLMEngineering           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+llm_engineering          1 hr 47 mins        ██████████████████░░░░░░░   71.36 % 
+xboxArudino              26 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
+Desktop                  15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.99 % 
+LLMEngineering           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
 
 💻 Operating System: 
-Windows                  3 hrs 22 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 31 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 10 mins (64.33%)
+⏱ AI Coding Time: 1 hr 19 mins (52.28%)
 
-✍️ 538 lines written by AI, 2,139 lines written by hand (20.1% AI-written)
+✍️ 411 lines written by AI, 2,139 lines written by hand (16.12% AI-written)
 
-🔤 17,607,820 Input Tokens, 89,063 Output Tokens
+🔤 13,944,932 Input Tokens, 84,705 Output Tokens
 
-💵 $70.64 Estimated AI Cost This Week
+💵 $54.58 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 18 AI Prompts
+🧠 4 AI Sessions, 10 AI Prompts
 
-Opus                     539 lines           █████████████████████████   100.00 % 
+Opus                     412 lines           █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 20.1% of written lines came from AI
-📝 Concise Prompter — average 96 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 86.74% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 16.12% of written lines came from AI
+📝 Concise Prompter — average 115 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 89.54% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -224,7 +223,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 10:25:38 UTC
+ Last Updated on 14/12/2026 11:10:20 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
