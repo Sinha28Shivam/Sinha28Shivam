@@ -161,49 +161,51 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   1 hr 33 mins        ████████████████░░░░░░░░░   62.16 % 
-Bash                     29 mins             █████░░░░░░░░░░░░░░░░░░░░   19.29 % 
-Other                    15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.99 % 
-JSON                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
-Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
+Python                   3 hrs 3 mins        ██████████████████░░░░░░░   71.64 % 
+Bash                     30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
+Other                    29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
+JSON                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 % 
+Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
 
 🔥 Editors: 
-VS Code                  1 hr 44 mins        █████████████████░░░░░░░░   68.89 % 
-Copilot CLI              33 mins             ██████░░░░░░░░░░░░░░░░░░░   22.27 % 
-Copilot                  13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
+VS Code                  2 hrs 53 mins       █████████████████░░░░░░░░   67.57 % 
+Copilot CLI              55 mins             █████░░░░░░░░░░░░░░░░░░░░   21.64 % 
+Codex Vscode             13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
+Copilot                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
+Cline Cli                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 
 🐱‍💻 Projects: 
-llm_engineering          1 hr 47 mins        ██████████████████░░░░░░░   71.36 % 
-xboxArudino              26 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
-Desktop                  15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.99 % 
-LLMEngineering           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
+llm_engineering          2 hrs 10 mins       █████████████░░░░░░░░░░░░   50.89 % 
+LLMEngineering           1 hr 24 mins        ████████░░░░░░░░░░░░░░░░░   32.92 % 
+xboxArudino              26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
+Desktop                  15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
 
 💻 Operating System: 
-Windows                  2 hrs 31 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 16 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 19 mins (52.28%)
+⏱ AI Coding Time: 1 hr 55 mins (44.98%)
 
-✍️ 411 lines written by AI, 2,139 lines written by hand (16.12% AI-written)
+✍️ 411 lines written by AI, 2,293 lines written by hand (15.2% AI-written)
 
-🔤 13,944,932 Input Tokens, 84,705 Output Tokens
+🔤 14,016,506 Input Tokens, 64,375 Output Tokens
 
-💵 $54.58 Estimated AI Cost This Week
+💵 $54.81 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 10 AI Prompts
+🧠 6 AI Sessions, 14 AI Prompts
 
 Opus                     412 lines           █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 16.12% of written lines came from AI
-📝 Concise Prompter — average 115 characters per prompt
+🧑‍💻 Mostly Hands-On — 15.2% of written lines came from AI
+📝 Concise Prompter — average 118 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 89.54% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 89.97% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -223,7 +225,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 14/12/2026 11:10:20 UTC
+ Last Updated on 15/12/2026 17:11:33 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
