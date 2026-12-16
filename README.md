@@ -116,9 +116,9 @@
 ## ⏱️ Weekly Coding Activity (WakaTime)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-250%20hrs%203%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-251%20hrs%2034%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-239%20hrs%2049%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-240%20hrs%2025%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.81%20million%20lines%20of%20code-blue?style=flat)
 
@@ -161,33 +161,34 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   3 hrs 3 mins        ██████████████████░░░░░░░   71.64 % 
-Bash                     30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
-Other                    29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
-JSON                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 % 
-Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+Python                   3 hrs 3 mins        ██████████████████░░░░░░░   71.51 % 
+Bash                     30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
+Other                    29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
+JSON                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
+Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 53 mins       █████████████████░░░░░░░░   67.57 % 
-Copilot CLI              55 mins             █████░░░░░░░░░░░░░░░░░░░░   21.64 % 
-Codex Vscode             13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
-Copilot                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
+VS Code                  2 hrs 53 mins       █████████████████░░░░░░░░   67.63 % 
+Copilot CLI              55 mins             █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
+Codex Vscode             13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
+Copilot                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
 Cline Cli                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 
 🐱‍💻 Projects: 
-llm_engineering          2 hrs 10 mins       █████████████░░░░░░░░░░░░   50.89 % 
-LLMEngineering           1 hr 24 mins        ████████░░░░░░░░░░░░░░░░░   32.92 % 
-xboxArudino              26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
-Desktop                  15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+llm_engineering          2 hrs 10 mins       █████████████░░░░░░░░░░░░   50.80 % 
+LLMEngineering           1 hr 24 mins        ████████░░░░░░░░░░░░░░░░░   32.86 % 
+xboxArudino              26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
+Desktop                  15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
 
 💻 Operating System: 
-Windows                  4 hrs 16 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 17 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 55 mins (44.98%)
+⏱ AI Coding Time: 1 hr 55 mins (45.08%)
 
 ✍️ 411 lines written by AI, 2,293 lines written by hand (15.2% AI-written)
 
@@ -195,7 +196,7 @@ Windows                  4 hrs 16 mins       ███████████�
 
 💵 $54.81 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 14 AI Prompts
+🧠 8 AI Sessions, 18 AI Prompts
 
 Opus                     412 lines           █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -203,7 +204,7 @@ GPT                      0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 15.2% of written lines came from AI
-📝 Concise Prompter — average 118 characters per prompt
+📝 Concise Prompter — average 110 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🔍 Hands-On Reviewer — 89.97% of changed lines were hand-edited
 ```
@@ -225,7 +226,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 15/12/2026 17:11:33 UTC
+ Last Updated on 16/12/2026 10:24:50 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
