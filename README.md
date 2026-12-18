@@ -161,52 +161,49 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   3 hrs 3 mins        ██████████████████░░░░░░░   71.51 % 
-Bash                     30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
-Other                    29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
-JSON                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
-Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
+Python                   2 hrs 55 mins       ███████████████████░░░░░░   75.85 % 
+Other                    29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
+Bash                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.27 % 
+Markdown                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 53 mins       █████████████████░░░░░░░░   67.63 % 
-Copilot CLI              55 mins             █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
-Codex Vscode             13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
-Copilot                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
-Cline Cli                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+VS Code                  2 hrs 45 mins       ██████████████████░░░░░░░   71.70 % 
+Copilot CLI              45 mins             █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
+Codex Vscode             13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.83 % 
+Copilot                  5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+Cline Cli                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
 
 🐱‍💻 Projects: 
-llm_engineering          2 hrs 10 mins       █████████████░░░░░░░░░░░░   50.80 % 
-LLMEngineering           1 hr 24 mins        ████████░░░░░░░░░░░░░░░░░   32.86 % 
-xboxArudino              26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
-Desktop                  15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+llm_engineering          2 hrs 10 mins       ██████████████░░░░░░░░░░░   56.63 % 
+LLMEngineering           1 hr 24 mins        █████████░░░░░░░░░░░░░░░░   36.63 % 
+Desktop                  15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 
 💻 Operating System: 
-Windows                  4 hrs 17 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 50 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 55 mins (45.08%)
+⏱ AI Coding Time: 1 hr 33 mins (40.35%)
 
-✍️ 411 lines written by AI, 2,293 lines written by hand (15.2% AI-written)
+✍️ 0 lines written by AI, 2,287 lines written by hand (0.0% AI-written)
 
-🔤 14,016,506 Input Tokens, 64,375 Output Tokens
+🔤 1,321,502 Input Tokens, 24,855 Output Tokens
 
-💵 $54.81 Estimated AI Cost This Week
+💵 $3.24 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 18 AI Prompts
+🧠 7 AI Sessions, 14 AI Prompts
 
-Opus                     412 lines           █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 15.2% of written lines came from AI
-📝 Concise Prompter — average 110 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 111 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 89.97% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -226,7 +223,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 03:39:17 UTC
+ Last Updated on 18/12/2026 02:53:29 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
