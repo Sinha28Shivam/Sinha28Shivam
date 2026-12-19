@@ -161,47 +161,43 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   2 hrs 55 mins       ███████████████████░░░░░░   75.85 % 
-Other                    29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
-Bash                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.27 % 
-Markdown                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
+Python                   1 hr 29 mins        █████████████████████░░░░   84.83 % 
+Other                    14 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.00 % 
+Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 45 mins       ██████████████████░░░░░░░   71.70 % 
-Copilot CLI              45 mins             █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
-Codex Vscode             13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.83 % 
-Copilot                  5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
-Cline Cli                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
+VS Code                  1 hr 9 mins         ████████████████░░░░░░░░░   65.85 % 
+Copilot CLI              21 mins             █████░░░░░░░░░░░░░░░░░░░░   20.64 % 
+Codex Vscode             13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
+Cline Cli                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
 
 🐱‍💻 Projects: 
-llm_engineering          2 hrs 10 mins       ██████████████░░░░░░░░░░░   56.63 % 
-LLMEngineering           1 hr 24 mins        █████████░░░░░░░░░░░░░░░░   36.63 % 
-Desktop                  15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+LLMEngineering           1 hr 22 mins        ████████████████████░░░░░   78.06 % 
+llm_engineering          22 mins             █████░░░░░░░░░░░░░░░░░░░░   21.49 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
 
 💻 Operating System: 
-Windows                  3 hrs 50 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 46 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 33 mins (40.35%)
+⏱ AI Coding Time: 36 mins (34.83%)
 
-✍️ 0 lines written by AI, 2,287 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 154 lines written by hand (0.0% AI-written)
 
-🔤 1,321,502 Input Tokens, 24,855 Output Tokens
+🔤 71,574 Input Tokens, 2,286 Output Tokens
 
-💵 $3.24 Estimated AI Cost This Week
+💵 $0.68 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 14 AI Prompts
+🧠 5 AI Sessions, 8 AI Prompts
 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 111 characters per prompt
+📝 Concise Prompter — average 103 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -223,7 +219,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 02:53:29 UTC
+ Last Updated on 19/12/2026 02:50:10 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
