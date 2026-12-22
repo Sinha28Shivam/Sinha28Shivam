@@ -161,45 +161,44 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   1 hr 29 mins        █████████████████████░░░░   84.83 % 
-Other                    14 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.00 % 
-Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
+Bash                     25 mins             █████████████████████████   98.15 % 
+Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 
 🔥 Editors: 
-VS Code                  1 hr 9 mins         ████████████████░░░░░░░░░   65.85 % 
-Copilot CLI              21 mins             █████░░░░░░░░░░░░░░░░░░░░   20.64 % 
-Codex Vscode             13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
-Cline Cli                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
+Codex Vscode             11 mins             ███████████░░░░░░░░░░░░░░   42.81 % 
+Antigravity              8 mins              █████████░░░░░░░░░░░░░░░░   34.14 % 
+VS Code                  3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
+Copilot CLI              2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
 
 🐱‍💻 Projects: 
-LLMEngineering           1 hr 22 mins        ████████████████████░░░░░   78.06 % 
-llm_engineering          22 mins             █████░░░░░░░░░░░░░░░░░░░░   21.49 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+xboxArudino              25 mins             █████████████████████████   98.15 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 
 💻 Operating System: 
-Windows                  1 hr 46 mins        █████████████████████████   100.00 % 
+Windows                  25 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 36 mins (34.83%)
+⏱ AI Coding Time: 25 mins (100.0%)
 
-✍️ 0 lines written by AI, 154 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 71,574 Input Tokens, 2,286 Output Tokens
+🔤 139,698 Input Tokens, 9,758 Output Tokens
 
-💵 $0.68 Estimated AI Cost This Week
+💵 $1.72 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 8 AI Prompts
+🧠 5 AI Sessions, 6 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 103 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 184 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -219,7 +218,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 02:50:16 UTC
+ Last Updated on 22/12/2026 04:31:23 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
