@@ -116,9 +116,9 @@
 ## ⏱️ Weekly Coding Activity (WakaTime)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-251%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-252%20hrs-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-240%20hrs%2026%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-240%20hrs%2051%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.81%20million%20lines%20of%20code-blue?style=flat)
 
@@ -161,18 +161,18 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Bash                     25 mins             █████████████████████████   98.15 % 
-Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
+Bash                     25 mins             █████████████████████████   99.75 % 
+Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
 
 🔥 Editors: 
-Codex Vscode             11 mins             ███████████░░░░░░░░░░░░░░   42.81 % 
-Antigravity              8 mins              █████████░░░░░░░░░░░░░░░░   34.14 % 
-VS Code                  3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
-Copilot CLI              2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
+Codex Vscode             11 mins             ███████████░░░░░░░░░░░░░░   43.50 % 
+Antigravity              8 mins              █████████░░░░░░░░░░░░░░░░   34.69 % 
+VS Code                  3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
+Copilot CLI              2 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.03 % 
 
 🐱‍💻 Projects: 
-xboxArudino              25 mins             █████████████████████████   98.15 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
+xboxArudino              25 mins             █████████████████████████   99.75 % 
+LLMEngineering           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
 
 💻 Operating System: 
 Windows                  25 mins             █████████████████████████   100.00 % 
@@ -181,7 +181,7 @@ Windows                  25 mins             ███████████�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 mins (100.0%)
+⏱ AI Coding Time: 25 mins (99.75%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -189,15 +189,15 @@ Windows                  25 mins             ███████████�
 
 💵 $1.72 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 6 AI Prompts
+🧠 4 AI Sessions, 2 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 184 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+📝 Concise Prompter — average 394 characters per prompt
+🎯 One-Shot Prompter — average 0 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -218,7 +218,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 04:31:23 UTC
+ Last Updated on 23/12/2026 03:46:40 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
