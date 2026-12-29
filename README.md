@@ -161,44 +161,22 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Bash                     25 mins             █████████████████████████   99.75 % 
-Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+Python                   0 secs              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Codex Vscode             11 mins             ███████████░░░░░░░░░░░░░░   43.50 % 
-Antigravity              8 mins              █████████░░░░░░░░░░░░░░░░   34.69 % 
-VS Code                  3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
-Copilot CLI              2 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.03 % 
+VS Code                  0 secs              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-xboxArudino              25 mins             █████████████████████████   99.75 % 
-LLMEngineering           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+LLMEngineering           0 secs              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  25 mins             █████████████████████████   100.00 % 
+Windows                  0 secs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 mins (99.75%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 139,698 Input Tokens, 9,758 Output Tokens
-
-💵 $1.72 Estimated AI Cost This Week
-
-🧠 4 AI Sessions, 2 AI Prompts
-
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 394 characters per prompt
-🎯 One-Shot Prompter — average 0 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -218,7 +196,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 28/12/2026 03:33:22 UTC
+ Last Updated on 29/12/2026 05:04:38 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
