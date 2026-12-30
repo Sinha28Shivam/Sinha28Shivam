@@ -120,11 +120,11 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-240%20hrs%2051%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.81%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.82%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 227.5 kB Used in GitHub's Storage 
+> 📦 227.7 kB Used in GitHub's Storage 
  > 
 > 🏆 399 Contributions in the Year 2026
  > 
@@ -138,18 +138,18 @@
 
 ```text
 🌞 Morning                461 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
-🌆 Daytime                1259 commits        ██████████░░░░░░░░░░░░░░░   39.69 % 
-🌃 Evening                733 commits         ██████░░░░░░░░░░░░░░░░░░░   23.11 % 
-🌙 Night                  719 commits         ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
+🌆 Daytime                1260 commits        ██████████░░░░░░░░░░░░░░░   39.71 % 
+🌃 Evening                733 commits         ██████░░░░░░░░░░░░░░░░░░░   23.10 % 
+🌙 Night                  719 commits         ██████░░░░░░░░░░░░░░░░░░░   22.66 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
 Monday                   585 commits         █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
-Tuesday                  327 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
-Wednesday                535 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
+Tuesday                  328 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+Wednesday                535 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.86 % 
 Thursday                 493 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
-Friday                   437 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
+Friday                   437 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
 Saturday                 104 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
 Sunday                   691 commits         █████░░░░░░░░░░░░░░░░░░░░   21.78 % 
 ```
@@ -161,22 +161,40 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   0 secs              █████████████████████████   100.00 % 
+Bash                     36 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-VS Code                  0 secs              █████████████████████████   100.00 % 
+VS Code                  28 mins             ███████████████████░░░░░░   76.68 % 
+Antigravity              7 mins              █████░░░░░░░░░░░░░░░░░░░░   19.34 % 
+Antigravity Desktop      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
 
 🐱‍💻 Projects: 
-LLMEngineering           0 secs              █████████████████████████   100.00 % 
+xboxArudino              36 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  0 secs              █████████████████████████   100.00 % 
+Windows                  36 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 20 mins (56.99%)
+
+✍️ 0 lines written by AI, 4 lines written by hand (0.0% AI-written)
+
+🔤 103,879 Input Tokens, 7,855 Output Tokens
+
+💵 $0.43 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 5 AI Prompts
+
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 115 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -196,7 +214,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 05:04:38 UTC
+ Last Updated on 30/12/2026 03:53:55 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
