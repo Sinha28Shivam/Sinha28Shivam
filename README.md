@@ -116,15 +116,15 @@
 ## ⏱️ Weekly Coding Activity (WakaTime)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-252%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-252%20hrs%2036%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-240%20hrs%2051%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-241%20hrs%2012%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.82%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 227.7 kB Used in GitHub's Storage 
+> 📦 227.8 kB Used in GitHub's Storage 
  > 
 > 🏆 399 Contributions in the Year 2026
  > 
@@ -161,24 +161,26 @@ Sunday                   691 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Bash                     36 mins             █████████████████████████   100.00 % 
+Bash                     36 mins             █████████████████░░░░░░░░   66.31 % 
+Python                   18 mins             ████████░░░░░░░░░░░░░░░░░   33.69 % 
 
 🔥 Editors: 
-VS Code                  28 mins             ███████████████████░░░░░░   76.68 % 
-Antigravity              7 mins              █████░░░░░░░░░░░░░░░░░░░░   19.34 % 
-Antigravity Desktop      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
+VS Code                  46 mins             █████████████████████░░░░   84.54 % 
+Antigravity              7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
+Antigravity Desktop      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
 
 🐱‍💻 Projects: 
-xboxArudino              36 mins             █████████████████████████   100.00 % 
+xboxArudino              36 mins             █████████████████░░░░░░░░   66.31 % 
+LLMEngineering           18 mins             ████████░░░░░░░░░░░░░░░░░   33.69 % 
 
 💻 Operating System: 
-Windows                  36 mins             █████████████████████████   100.00 % 
+Windows                  55 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 mins (56.99%)
+⏱ AI Coding Time: 22 mins (40.08%)
 
 ✍️ 0 lines written by AI, 4 lines written by hand (0.0% AI-written)
 
@@ -186,7 +188,7 @@ Windows                  36 mins             ███████████�
 
 💵 $0.43 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 5 AI Prompts
+🧠 3 AI Sessions, 5 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
@@ -214,7 +216,7 @@ CSS                      2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Sinha28Shivam/Sinha28Shivam/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 03:53:55 UTC
+ Last Updated on 31/12/2026 04:00:15 UTC
 <!--END_SECTION:waka-->
 
 ## 🌐 Connect with Me
